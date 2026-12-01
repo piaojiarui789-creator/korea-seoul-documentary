@@ -1,0 +1,102 @@
+{
+  "census2019": {
+    "archive": "census-2019.pdf",
+    "bytes": 9012302,
+    "url": "https://mods.go.kr/boardDownload.es?bid=203&list_no=384690&seq=1"
+  },
+  "southeast": {
+    "archive": "southeast-migration-2025.pdf",
+    "bytes": 2723683,
+    "url": "https://mods.go.kr/boardDownload.es?bid=5171&list_no=443497&seq=6"
+  },
+  "establishments": {
+    "archive": "establishments-2024.pdf",
+    "bytes": 1563617,
+    "url": "https://www.mods.go.kr/boardDownload.es?bid=233&list_no=438719&seq=7"
+  },
+  "innovation": {
+    "archive": "innovation-2025-release.html",
+    "bytes": 61171,
+    "url": "https://mods.go.kr/board.es?act=view&bid=5110&list_no=447670&mid=a30301010100"
+  },
+  "wages": {
+    "archive": "wages-2025.pdf",
+    "bytes": 5598495,
+    "url": "https://www.mods.go.kr/boardDownload.es?bid=5110&list_no=442930&seq=1"
+  },
+  "aging": {
+    "archive": "aging-population.pdf",
+    "bytes": 2834530,
+    "url": "https://www.mods.go.kr/boardDownload.es?bid=5110&list_no=442364&seq=2"
+  },
+  "GRDPHistorical": {
+    "archive": "historical-regional-accounts.pdf",
+    "bytes": 3942451,
+    "url": "https://mods.go.kr/boardDownload.es?bid=11802&list_no=428489&seq=2"
+  },
+  "housing": {
+    "archive": "housing-2025-release.html",
+    "bytes": 150840,
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156789623"
+  },
+  "housingSeries": {
+    "archive": "housing-historical-series.html",
+    "bytes": 78594,
+    "url": "https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=F0188&period=N&stts_cd=F018801"
+  },
+  "registered": {
+    "archive": "resident-register-eNara.html",
+    "bytes": 87874,
+    "url": "https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?freq=Y&idx_cd=1041&period=N&stts_cd=104102"
+  },
+  "birth": {
+    "archive": "births-2025-release.html",
+    "bytes": 101938,
+    "url": "https://mods.go.kr/board.es?act=view&bid=204&list_no=446625&mid=a10301020100"
+  },
+  "designated": {
+    "archive": "designated-regions.html",
+    "bytes": 167884,
+    "url": "https://www.mois.go.kr/frt/sub/a06/b06/populationDecline/screen.do"
+  },
+  "projection": {
+    "archive": "projection-2052-release.html",
+    "bytes": 104683,
+    "url": "https://mods.go.kr/board.es?act=view&bid=207&list_no=431113&mid=a10301020100"
+  },
+  "newTowns": {
+    "archive": "new-towns-history.html",
+    "bytes": 23541,
+    "url": "https://theme.archives.go.kr/next/govpo/detail.do?policySeq=317"
+  },
+  "busanPort": {
+    "archive": "busan-port-statistics.html",
+    "bytes": 282987,
+    "url": "https://busanpa.com/index.bpa?menuCd=DOM_000000105005001004"
+  },
+  "expressway": {
+    "archive": "expressway-history.html",
+    "bytes": 159016,
+    "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148696466"
+  },
+  "subway": {
+    "archive": "seoul-subway-history.html",
+    "bytes": 165467,
+    "url": "https://archives.seoul.go.kr/contents/seoulmt1st"
+  },
+  "olympics": {
+    "archive": "seoul-city-history.html",
+    "bytes": 162574,
+    "url": "https://english.seoul.go.kr/seoul-views/meaning-of-seoul/1-history/"
+  },
+  "sejong": {
+    "archive": "sejong-history.html",
+    "bytes": 27032,
+    "url": "https://www.naacc.go.kr/ENG/contents/E2010000000.do"
+  },
+  "bok": {
+    "archive": "bank-of-korea-regional-migration.html",
+    "bytes": 998585,
+    "url": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?menuNo=200433&nttId=10080338"
+  }
+}

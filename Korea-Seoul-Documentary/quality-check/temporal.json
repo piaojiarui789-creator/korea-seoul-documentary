@@ -1,0 +1,59 @@
+{
+  "file": "republic-of-seoul.mp4",
+  "fps": 30.0,
+  "checkedFrames": 7200,
+  "startFrame": 0,
+  "endFrameExclusive": 7200,
+  "isolatedFlashes": [],
+  "possibleRepeatedTiles": [],
+  "largestFrameChanges": [
+    {
+      "frame": 61,
+      "meanRGBChange": 8.916
+    },
+    {
+      "frame": 62,
+      "meanRGBChange": 8.556
+    },
+    {
+      "frame": 63,
+      "meanRGBChange": 8.218
+    },
+    {
+      "frame": 900,
+      "meanRGBChange": 8.184
+    },
+    {
+      "frame": 64,
+      "meanRGBChange": 7.765
+    },
+    {
+      "frame": 65,
+      "meanRGBChange": 7.5
+    },
+    {
+      "frame": 66,
+      "meanRGBChange": 7.202
+    },
+    {
+      "frame": 67,
+      "meanRGBChange": 6.986
+    },
+    {
+      "frame": 68,
+      "meanRGBChange": 6.699
+    },
+    {
+      "frame": 69,
+      "meanRGBChange": 6.529
+    },
+    {
+      "frame": 70,
+      "meanRGBChange": 6.344
+    },
+    {
+      "frame": 71,
+      "meanRGBChange": 6.173
+    }
+  ]
+}

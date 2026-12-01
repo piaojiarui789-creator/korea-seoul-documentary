@@ -1,0 +1,50 @@
+[
+  {
+    "file": "renders/segments/01-opening.mp4",
+    "masterVsChapterFirstFrameMAE": 0.271,
+    "masterVsChapterLastFrameMAE": 0.284,
+    "masterJoinMAE": null
+  },
+  {
+    "file": "renders/segments/02-the-road-to-seoul.mp4",
+    "masterVsChapterFirstFrameMAE": 0.337,
+    "masterVsChapterLastFrameMAE": 0.53,
+    "masterJoinMAE": 9.813
+  },
+  {
+    "file": "renders/segments/03-seoul-and-the-capital-region.mp4",
+    "masterVsChapterFirstFrameMAE": 0.382,
+    "masterVsChapterLastFrameMAE": 0.459,
+    "masterJoinMAE": 5.207
+  },
+  {
+    "file": "renders/segments/04-migration.mp4",
+    "masterVsChapterFirstFrameMAE": 0.384,
+    "masterVsChapterLastFrameMAE": 0.327,
+    "masterJoinMAE": 5.702
+  },
+  {
+    "file": "renders/segments/05-opportunities.mp4",
+    "masterVsChapterFirstFrameMAE": 0.339,
+    "masterVsChapterLastFrameMAE": 0.422,
+    "masterJoinMAE": 5.338
+  },
+  {
+    "file": "renders/segments/06-wages-and-daily-life.mp4",
+    "masterVsChapterFirstFrameMAE": 0.341,
+    "masterVsChapterLastFrameMAE": 0.543,
+    "masterJoinMAE": 5.878
+  },
+  {
+    "file": "renders/segments/07-regional-cities.mp4",
+    "masterVsChapterFirstFrameMAE": 0.428,
+    "masterVsChapterLastFrameMAE": 0.727,
+    "masterJoinMAE": 5.86
+  },
+  {
+    "file": "renders/segments/08-alternative-futures.mp4",
+    "masterVsChapterFirstFrameMAE": 0.458,
+    "masterVsChapterLastFrameMAE": 0.545,
+    "masterJoinMAE": 6.996
+  }
+]

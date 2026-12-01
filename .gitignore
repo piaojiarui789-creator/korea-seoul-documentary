@@ -1,0 +1,14 @@
+.DS_Store
+node_modules/
+.pixi/
+.venv/
+__pycache__/
+.env
+.env.*
+dist/
+*.pyc
+*.dmg
+/Korea-Seoul-Documentary/renders/final/
+/Korea-Seoul-Documentary/renders/segments/
+/Korea-Seoul-Documentary/renders/previews/
+/Korea-Seoul-Documentary/renders/archive/

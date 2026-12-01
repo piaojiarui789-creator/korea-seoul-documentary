@@ -1,0 +1,45 @@
+{
+  "name": "korea-seoul-documentary",
+  "version": "1.0.0",
+  "description": "Korean social geography documentary",
+  "repository": {},
+  "license": "UNLICENSED",
+  "engines": {
+    "node": "^20.19.0 || ^22.13.0 || >=24"
+  },
+  "private": true,
+  "dependencies": {
+    "@remotion/cli": "4.0.545",
+    "@remotion/paths": "4.0.545",
+    "d3-scale": "4.0.2",
+    "d3-shape": "3.2.0",
+    "gsap": "3.15.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.545",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@remotion/eslint-config-flat": "4.0.545",
+    "@types/d3-scale": "4.0.9",
+    "@types/d3-shape": "3.1.7",
+    "@types/react": "19.3.0",
+    "@types/three": "0.185.0",
+    "@types/web": "0.0.166",
+    "eslint": "10.12.0",
+    "prettier": "3.8.1",
+    "typescript": "5.9.3"
+  },
+  "scripts": {
+    "dev": "remotion studio",
+    "build": "remotion bundle",
+    "upgrade": "remotion upgrade",
+    "lint": "eslint src && tsc",
+    "render:opening": "remotion render src/index.ts Opening30 renders/previews/opening-30s.mp4 --codec=h264 --audio-codec=aac --sample-rate=48000 --audio-bitrate=192k --crf=17 --jpeg-quality=93 --color-space=bt709 --concurrency=4",
+    "render:film": "remotion render src/index.ts FullFilm renders/final/republic-of-seoul.mp4 --codec=h264 --audio-codec=aac --sample-rate=48000 --audio-bitrate=192k --crf=17 --jpeg-quality=93 --color-space=bt709 --concurrency=7 --gop=90 --x264-preset=fast --disallow-parallel-encoding",
+    "render:segments": "python3 tools/split-film.py"
+  },
+  "allowScripts": {
+    "esbuild": false
+  }
+}

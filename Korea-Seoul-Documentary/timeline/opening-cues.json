@@ -1,0 +1,51 @@
+{
+  "composition": "Opening30",
+  "frameRate": 30,
+  "endFrameExclusive": 900,
+  "sceneStates": [
+    {
+      "startFrame": 0,
+      "endFrameExclusive": 60,
+      "view": "沿程序化 3D 铁路前进。窗灯和车道引向朱红光点，首帧出现韩英提问。",
+      "inherit": "朱红光点沿轨道前行，引导视线"
+    },
+    {
+      "startFrame": 60,
+      "endFrameExclusive": 156,
+      "view": "城市透视抬升到全国地形",
+      "inherit": "同一朱红光点接到首尔地图锚点"
+    },
+    {
+      "startFrame": 156,
+      "endFrameExclusive": 297,
+      "view": "全国人口粒子及首都圈的全国占比",
+      "inherit": "地图内粒子按市道数值出现，首都圈颜色依次清晰"
+    },
+    {
+      "startFrame": 297,
+      "endFrameExclusive": 528,
+      "view": "对照全国人口及首都圈所占国土面积",
+      "inherit": "同一批粒子重排成比例点阵"
+    },
+    {
+      "startFrame": 528,
+      "endFrameExclusive": 672,
+      "view": "人口与土地对照收束至 1955 年实测点、同时保持韩国全图和来源。",
+      "inherit": "地图材质由现代人口图转为历史参考，数字缩入对比图"
+    },
+    {
+      "startFrame": 672,
+      "endFrameExclusive": 900,
+      "view": "展开 1966 年观测点和首尔市份额。右侧同一地图长出首尔至釜山连接轴。",
+      "inherit": "保留全国构图，连接首尔和釜山作为下一段入口"
+    }
+  ],
+  "outgoingState": {
+    "nextGlobalFrame": 900,
+    "date": "1970-07-07",
+    "camera": "national atlas at x830 y10, full view, flat pitch",
+    "anchor": "Seoul and Busan markers connected by a labeled schematic axis",
+    "mapping": "2025 SGIS current boundaries, labeled as location reference",
+    "audio": "全片同一帧轴的纯器乐时间线。30 秒预览才单独淡出。"
+  }
+}

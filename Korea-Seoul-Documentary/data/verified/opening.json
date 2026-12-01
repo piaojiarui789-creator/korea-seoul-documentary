@@ -1,0 +1,33 @@
+{
+  "census": {
+    "asOf": "2025-11-01",
+    "method": "등록센서스",
+    "nationalRounded": 51820000,
+    "capitalRounded": 26380000,
+    "capitalSharePercent": 50.9,
+    "seoulSharePercent": 18.0,
+    "dotRepresentsApproxPeople": 20000,
+    "source": "https://www.mods.go.kr/board.es?act=view&bid=203&list_no=446219&mid=a10301020200"
+  },
+  "land": {
+    "capitalShareApproxPercent": 12,
+    "source": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?menuNo=200433&nttId=10080338"
+  },
+  "historical": {
+    "year": 1955,
+    "capitalSharePercent": 18.3,
+    "seoulSharePercent": 7.3,
+    "sourceTable": "한국의 사회동향 2025 · 표 I-3",
+    "source": "https://mods.go.kr/boardDownload.es?bid=12303&list_no=443112&seq=1",
+    "nextObservation": {
+      "year": 1966,
+      "capitalSharePercent": 23.6,
+      "seoulSharePercent": 13.0
+    }
+  },
+  "expressway": {
+    "openingISODate": "1970-07-07",
+    "source": "https://www.korea.kr/news/policyNewsView.do?newsId=148696466",
+    "geometry": "Seoul and Busan endpoint markers with a schematic connection"
+  }
+}

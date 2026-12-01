@@ -1,0 +1,183 @@
+1
+00:00:00,000 --> 00:00:03,400
+At 20, would you leave your hometown for Seoul?
+
+2
+00:00:04,750 --> 00:00:07,500
+In 2025, South Korea had about 51.82 million people.
+
+3
+00:00:07,500 --> 00:00:10,800
+50.9% lived in the capital region: Seoul, Incheon and Gyeonggi.
+
+4
+00:00:11,200 --> 00:00:15,400
+Over half the population on about 12% of the land.
+
+5
+00:00:15,500 --> 00:00:18,400
+When did the population start to concentrate?
+
+6
+00:00:18,700 --> 00:00:22,600
+In 1955, the capital region held 18.3% of the population.
+
+7
+00:00:22,600 --> 00:00:26,500
+Amid industrialization, the share reached 23.6% in 1966.
+
+8
+00:00:26,500 --> 00:00:30,000
+Soon, the Gyeongbu Expressway would link Seoul and Busan.
+
+9
+00:00:30,000 --> 00:00:34,500
+In July 1970, an expressway linked Seoul and Busan.
+
+10
+00:00:34,500 --> 00:00:39,800
+Four years later, the subway opened from Seoul Station to Cheongnyangni.
+
+11
+00:00:39,800 --> 00:00:45,200
+In 1975, the capital region gained about 641,000 net domestic migrants.
+
+12
+00:00:45,200 --> 00:00:49,600
+A decade later, about 39% of the population lived in the capital region.
+
+13
+00:00:49,600 --> 00:00:54,200
+The 1988 Seoul Olympics took place as the city was changing rapidly.
+
+14
+00:00:54,200 --> 00:01:00,000
+Five new towns in the capital region supplied about 292,000 homes.
+
+15
+00:01:00,000 --> 00:01:05,000
+From 1995 to 2005, Seoul’s share fell while the capital region’s rose.
+
+16
+00:01:05,000 --> 00:01:09,500
+In 2015, the capital region held 49.5% and Seoul city held 19.4%.
+
+17
+00:01:09,500 --> 00:01:14,000
+The capital region first passed half the national population in 2019.
+
+18
+00:01:14,000 --> 00:01:19,000
+In 2025, the capital region held 50.9% and Seoul city held 18.0%.
+
+19
+00:01:19,000 --> 00:01:30,000
+The registered population fell in Seoul and grew in Gyeonggi and Incheon.
+
+20
+00:01:30,000 --> 00:01:34,200
+Population change and domestic migration tell different parts of the story.
+
+21
+00:01:34,200 --> 00:01:40,000
+Net inflows once exceeded 640,000 and sometimes turned negative in the early 2010s.
+
+22
+00:01:40,000 --> 00:01:44,800
+Net inflows were about 88,000 in 2020 and 38,000 in 2025.
+
+23
+00:01:44,800 --> 00:01:49,400
+The region gained people aged 19–34 and lost people aged 40–64.
+
+24
+00:01:49,400 --> 00:01:54,700
+Seoul gained people in their twenties and lost people in their thirties.
+
+25
+00:01:54,700 --> 00:02:00,000
+Within the capital region, more people moved out of Seoul than into it.
+
+26
+00:02:00,000 --> 00:02:05,700
+Work was the top reason reported by movers from Busan, Ulsan and South Gyeongsang.
+
+27
+00:02:05,700 --> 00:02:12,200
+The capital region accounted for 52.8% of regional output in 2024.
+
+28
+00:02:12,200 --> 00:02:16,200
+The capital region held 48.8% of establishments and 51.8% of their workers.
+
+29
+00:02:16,200 --> 00:02:22,000
+Patent applications and international students were also concentrated there.
+
+30
+00:02:22,000 --> 00:02:30,000
+Regular employees averaged ₩4.55m a month in Seoul and ₩4.09m nationwide.
+
+31
+00:02:30,000 --> 00:02:35,300
+In the study, young adults who moved to the capital region had higher income and debt.
+
+32
+00:02:35,300 --> 00:02:39,500
+In a separate sample, average commutes were 35.9 and 25.3 minutes.
+
+33
+00:02:39,500 --> 00:02:45,900
+In 2025, the median home-price-to-income ratio for capital-region owners was 8.2.
+
+34
+00:02:45,900 --> 00:02:50,600
+Capital-region renters spent a median 19.7% of monthly income on rent.
+
+35
+00:02:50,600 --> 00:02:54,400
+The groups also differed in burnout and reported well-being.
+
+36
+00:02:54,400 --> 00:03:00,000
+Average private education spending fell in both Seoul and the country in 2025.
+
+37
+00:03:00,000 --> 00:03:06,700
+Busan’s population fell. Its port handled about 24.88 million TEUs in 2025.
+
+38
+00:03:06,700 --> 00:03:11,900
+The share aged 65 and older rose nationwide and in the capital region.
+
+39
+00:03:11,900 --> 00:03:15,500
+The national total fertility rate fell to 0.721 in 2023.
+
+40
+00:03:15,500 --> 00:03:20,000
+The rate rose in 2024 and 2025, both nationally and in the capital region.
+
+41
+00:03:20,000 --> 00:03:24,600
+The number of officially designated population-decline areas rose from 89 to 92.
+
+42
+00:03:24,600 --> 00:03:30,000
+The 2052 projection depends on assumptions about births, deaths, and migration.
+
+43
+00:03:30,000 --> 00:03:35,200
+Sejong’s registered population grew from 243,000 to 392,000.
+
+44
+00:03:35,200 --> 00:03:38,700
+Sejong’s net migration was −47, with gains in ages 20–39.
+
+45
+00:03:38,700 --> 00:03:42,300
+Bank of Korea researchers proposed investing in regional hubs.
+
+46
+00:03:42,300 --> 00:03:47,800
+If you could do the work you want in your hometown, would you still move to Seoul?

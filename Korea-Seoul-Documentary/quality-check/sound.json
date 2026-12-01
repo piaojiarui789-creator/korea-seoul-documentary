@@ -1,0 +1,47 @@
+[
+  {
+    "file": "renders/final/republic-of-seoul.mp4",
+    "seconds": 240.0,
+    "pearsonCorrelationToInstrumentalMix": 0.9999459
+  },
+  {
+    "file": "renders/segments/01-opening.mp4",
+    "seconds": 30.0,
+    "pearsonCorrelationToInstrumentalMix": 0.999864
+  },
+  {
+    "file": "renders/segments/02-the-road-to-seoul.mp4",
+    "seconds": 30.0,
+    "pearsonCorrelationToInstrumentalMix": 0.9997944
+  },
+  {
+    "file": "renders/segments/03-seoul-and-the-capital-region.mp4",
+    "seconds": 30.0,
+    "pearsonCorrelationToInstrumentalMix": 0.9997128
+  },
+  {
+    "file": "renders/segments/04-migration.mp4",
+    "seconds": 30.0,
+    "pearsonCorrelationToInstrumentalMix": 0.9998647
+  },
+  {
+    "file": "renders/segments/05-opportunities.mp4",
+    "seconds": 30.0,
+    "pearsonCorrelationToInstrumentalMix": 0.9998222
+  },
+  {
+    "file": "renders/segments/06-wages-and-daily-life.mp4",
+    "seconds": 30.0,
+    "pearsonCorrelationToInstrumentalMix": 0.9999013
+  },
+  {
+    "file": "renders/segments/07-regional-cities.mp4",
+    "seconds": 30.0,
+    "pearsonCorrelationToInstrumentalMix": 0.9998805
+  },
+  {
+    "file": "renders/segments/08-alternative-futures.mp4",
+    "seconds": 30.0,
+    "pearsonCorrelationToInstrumentalMix": 0.9998577
+  }
+]

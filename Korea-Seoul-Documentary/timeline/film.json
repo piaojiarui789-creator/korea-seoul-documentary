@@ -1,0 +1,432 @@
+{
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "status": "连续动画修订版的有效时间轴。四分钟、八段、45 个主要镜头。",
+  "shots": [
+    {
+      "shot": 1,
+      "segment": 1,
+      "startFrame": 0,
+      "endFrameExclusive": 60,
+      "brief": "沿程序化 3D 铁路前进。窗灯和车道引向朱红光点，首帧出现韩英提问。",
+      "transition": "朱红光点沿轨道前行，引导视线",
+      "productionReview": "原创程序化场景，标示城市空间示意。开场提问始于第 0 帧，仅使用屏幕韩英文字。"
+    },
+    {
+      "shot": 2,
+      "segment": 1,
+      "startFrame": 60,
+      "endFrameExclusive": 156,
+      "brief": "城市透视抬升到全国地形",
+      "transition": "同一朱红光点接到首尔地图锚点",
+      "productionReview": "SGIS 2025 第二季度为现代参照。检查 제주도、울릉도、독도 和 동해。"
+    },
+    {
+      "shot": 3,
+      "segment": 1,
+      "startFrame": 156,
+      "endFrameExclusive": 297,
+      "brief": "全国人口粒子及首都圈的全国占比",
+      "transition": "地图内粒子按市道数值出现，首都圈颜色依次清晰",
+      "productionReview": "2025 普查。点代表约 2 万人，市道内位置为示意。"
+    },
+    {
+      "shot": 4,
+      "segment": 1,
+      "startFrame": 297,
+      "endFrameExclusive": 528,
+      "brief": "对照全国人口及首都圈所占国土面积",
+      "transition": "同一批粒子重排成比例点阵",
+      "productionReview": "人口与面积分别标普查和韩国银行。首尔市普查份额另为 18.0%。"
+    },
+    {
+      "shot": 5,
+      "segment": 1,
+      "startFrame": 528,
+      "endFrameExclusive": 672,
+      "brief": "人口与土地对照收束至 1955 年实测点、同时保持韩国全图和来源。",
+      "transition": "地图材质由现代人口图转为历史参考，数字缩入对比图",
+      "productionReview": "历史普查点采用表 I-3，地图现代区划注明位置参考。"
+    },
+    {
+      "shot": 6,
+      "segment": 1,
+      "startFrame": 672,
+      "endFrameExclusive": 900,
+      "brief": "展开 1966 年观测点和首尔市份额。右侧同一地图长出首尔至釜山连接轴。",
+      "transition": "保留全国构图，连接首尔和釜山作为下一段入口",
+      "productionReview": "只展示 1955 与 1966 两个实测点。使用现代区划作定位，并标清首尔至釜山仅为连接轴示意。"
+    },
+    {
+      "shot": 7,
+      "segment": 2,
+      "startFrame": 900,
+      "endFrameExclusive": 1035,
+      "brief": "1970年京釜高速公路",
+      "transition": "继承上段线路，摄像机沿路径高速前进",
+      "productionReview": "画面使用 1970 年全线开通时段，拟真重建加画面标识。"
+    },
+    {
+      "shot": 8,
+      "segment": 2,
+      "startFrame": 1035,
+      "endFrameExclusive": 1194,
+      "brief": "1974年首尔地铁1号线",
+      "transition": "公路延伸变为铁路，列车从镜头前经过",
+      "productionReview": "历史地下段使用首尔站–清凉里。现代延伸线路另行处理。"
+    },
+    {
+      "shot": 9,
+      "segment": 2,
+      "startFrame": 1194,
+      "endFrameExclusive": 1356,
+      "brief": "1975年首都圈31.5%，净流入约64.1万人",
+      "transition": "列车窗口中的乘客逐渐变成人口粒子"
+    },
+    {
+      "shot": 10,
+      "segment": 2,
+      "startFrame": 1356,
+      "endFrameExclusive": 1488,
+      "brief": "1985年首都圈人口39.1%",
+      "transition": "粒子在同一地图上逐渐堆叠形成城市"
+    },
+    {
+      "shot": 11,
+      "segment": 2,
+      "startFrame": 1488,
+      "endFrameExclusive": 1626,
+      "brief": "1988年前后的首尔城市发展",
+      "transition": "摄像机从建筑群之间穿过，沿汉江推进"
+    },
+    {
+      "shot": 12,
+      "segment": 2,
+      "startFrame": 1626,
+      "endFrameExclusive": 1800,
+      "brief": "第一代五个新城、29.2万套住宅",
+      "transition": "持续跟随三维轨道和楼群。楼体降低时，两个轮廓变形成下一镜的双人口曲线。",
+      "productionReview": "国家记录院核对五个新城、建设时期及 29.2 万套住房。"
+    },
+    {
+      "shot": 13,
+      "segment": 3,
+      "startFrame": 1800,
+      "endFrameExclusive": 1950,
+      "brief": "1995年至2005年人口变化",
+      "transition": "接续三维建筑形成的双曲线"
+    },
+    {
+      "shot": 14,
+      "segment": 3,
+      "startFrame": 1950,
+      "endFrameExclusive": 2085,
+      "brief": "2015年首都圈49.5%，首尔19.4%",
+      "transition": "曲线沿时间轴延伸，保留两组颜色"
+    },
+    {
+      "shot": 15,
+      "segment": 3,
+      "startFrame": 2085,
+      "endFrameExclusive": 2220,
+      "brief": "2019年跨越50%",
+      "transition": "曲线触及50%时，地图上的人口同步重组"
+    },
+    {
+      "shot": 16,
+      "segment": 3,
+      "startFrame": 2220,
+      "endFrameExclusive": 2370,
+      "brief": "2024与2025年50.8%和50.9%",
+      "transition": "时间轴继续变化，地图与人口光点同步"
+    },
+    {
+      "shot": 17,
+      "segment": 3,
+      "startFrame": 2370,
+      "endFrameExclusive": 2700,
+      "brief": "首尔-63万、京畿道+101.4万、仁川+10.9万",
+      "transition": "曲线折叠为三个区域的立体人口图，再延伸为迁移路径",
+      "productionReview": "更换单位、轴与口径说明，明确 2016–2025 年末居民登记人口。"
+    },
+    {
+      "shot": 18,
+      "segment": 4,
+      "startFrame": 2700,
+      "endFrameExclusive": 2826,
+      "brief": "全国人口迁移地图",
+      "transition": "用同一地图投影画釜山出发的共用线段及三条支路，随后路线变形为净迁移曲线。",
+      "productionReview": "韩国国内人口迁移统计附表7。釜山至首尔、仁川、京畿道净迁移分别是 +5,493、+1,074、+3,241 人，合计 +9,808。路线使用同一官方地图锚点，画面标示概念图。"
+    },
+    {
+      "shot": 19,
+      "segment": 4,
+      "startFrame": 2826,
+      "endFrameExclusive": 3000,
+      "brief": "1970至2017年净迁移历史",
+      "transition": "地图中的流动路径逐渐排列成正负值时间线"
+    },
+    {
+      "shot": 20,
+      "segment": 4,
+      "startFrame": 3000,
+      "endFrameExclusive": 3144,
+      "brief": "2020、2024与2025年净迁移变化",
+      "transition": "保留曲线和历史数据，镜头跟随时间节点前进"
+    },
+    {
+      "shot": 21,
+      "segment": 4,
+      "startFrame": 3144,
+      "endFrameExclusive": 3282,
+      "brief": "19–34岁与40–64岁人口迁移差异",
+      "transition": "原有曲线分裂为上下两组相反方向的粒子"
+    },
+    {
+      "shot": 22,
+      "segment": 4,
+      "startFrame": 3282,
+      "endFrameExclusive": 3441,
+      "brief": "首尔20多岁净流入与30多岁净流出",
+      "transition": "两组粒子变成人物剪影，再融入城市街道"
+    },
+    {
+      "shot": 23,
+      "segment": 4,
+      "startFrame": 3441,
+      "endFrameExclusive": 3600,
+      "brief": "首尔、仁川及京畿道内部人口迁移",
+      "transition": "摄像机跟随人物进入地铁，轨道延伸至商务区"
+    },
+    {
+      "shot": 24,
+      "segment": 5,
+      "startFrame": 3600,
+      "endFrameExclusive": 3771,
+      "brief": "东南地区迁往首都圈的职业、家庭、教育原因",
+      "transition": "商务区、住宅和学校在同一城市空间内依次展开",
+      "productionReview": "分母限于釜山、蔚山、庆南迁往首都圈的人。画面标 2025 年申报主要原因。"
+    },
+    {
+      "shot": 25,
+      "segment": 5,
+      "startFrame": 3771,
+      "endFrameExclusive": 3966,
+      "brief": "GRDP历史占比及地区经济差异",
+      "transition": "城市建筑根据经济数据改变高度，形成比例正确的立体图表",
+      "productionReview": "名义 GRDP 使用官方历史与新版各自的发布口径，分组显示，不跨版连线。"
+    },
+    {
+      "shot": 26,
+      "segment": 5,
+      "startFrame": 3966,
+      "endFrameExclusive": 4086,
+      "brief": "事业场所与员工分布",
+      "transition": "镜头穿过经济建筑，内部出现办公室与员工示意"
+    },
+    {
+      "shot": 27,
+      "segment": 5,
+      "startFrame": 4086,
+      "endFrameExclusive": 4260,
+      "brief": "核实后的专利、创新产业及人才数据",
+      "transition": "从办公桌或产业设施向上拉远，形成产业分布地图"
+    },
+    {
+      "shot": 28,
+      "segment": 5,
+      "startFrame": 4260,
+      "endFrameExclusive": 4500,
+      "brief": "2021–2025年工资变化",
+      "transition": "城市建筑重新排列成工资曲线，镜头最终进入其中一栋建筑",
+      "productionReview": "2025 常用劳动者平均月工资，固定及加班报酬。首尔 455 万，全国 409 万。"
+    },
+    {
+      "shot": 29,
+      "segment": 6,
+      "startFrame": 4500,
+      "endFrameExclusive": 4659,
+      "brief": "两个青年群体的收入与债务对比",
+      "transition": "从上一段办公室内的人物进入双城平行叙事",
+      "productionReview": "2022 年 19–34 岁样本，按毕业高中及现居地分组。"
+    },
+    {
+      "shot": 30,
+      "segment": 6,
+      "startFrame": 4659,
+      "endFrameExclusive": 4785,
+      "brief": "通勤时间35.9分钟与25.3分钟",
+      "transition": "人物沿不同交通线路前进，路径长度变为时间比较",
+      "productionReview": "2020 年普查抽样按出生地和现居地分组，独立于 2022 年收入样本。"
+    },
+    {
+      "shot": 31,
+      "segment": 6,
+      "startFrame": 4785,
+      "endFrameExclusive": 4977,
+      "brief": "2014–2025年房价收入比变化",
+      "transition": "三维通勤轨道过渡到住房剖面，轨道与房价收入比线条衔接。"
+    },
+    {
+      "shot": 32,
+      "segment": 6,
+      "startFrame": 4977,
+      "endFrameExclusive": 5118,
+      "brief": "全国与各地区租金收入比",
+      "transition": "住宅建筑打开剖面，收入比例转变为内部空间化图表",
+      "productionReview": "2025 年 RIR 采用各市道全租转月租换算率，历史比较有方法断点。"
+    },
+    {
+      "shot": 33,
+      "segment": 6,
+      "startFrame": 5118,
+      "endFrameExclusive": 5232,
+      "brief": "倦怠及主观幸福感",
+      "transition": "保留人物所在空间，通过白天到夜晚的变化表现生活",
+      "productionReview": "群体差异与示意人物分开，避免个人因果推论。"
+    },
+    {
+      "shot": 34,
+      "segment": 6,
+      "startFrame": 5232,
+      "endFrameExclusive": 5400,
+      "brief": "教育支出历史变化",
+      "transition": "房间内的书本、课桌和教育场所排列为动态统计图，镜头向外拉远",
+      "productionReview": "全体中小学生人均月均支出，真实保留 2024–2025 下降。"
+    },
+    {
+      "shot": 35,
+      "segment": 7,
+      "startFrame": 5400,
+      "endFrameExclusive": 5601,
+      "brief": "釜山、光州、全北、庆北人口变化",
+      "transition": "住宅铺面展开为码头水岸，堆箱和吊机继承投影；地图换成区域数据坐标。",
+      "productionReview": "加入釜山港实际吞吐或大田青年流动案例，保留人口与产业各自口径。"
+    },
+    {
+      "shot": 36,
+      "segment": 7,
+      "startFrame": 5601,
+      "endFrameExclusive": 5757,
+      "brief": "2020–2024年老龄化变化",
+      "transition": "区域人口粒子重新排列成年龄结构",
+      "productionReview": "首尔 2021 年 16.8%、2022 年 17.6%。居民登记 65 岁及以上。"
+    },
+    {
+      "shot": 37,
+      "segment": 7,
+      "startFrame": 5757,
+      "endFrameExclusive": 5865,
+      "brief": "2020–2023年生育率下降",
+      "transition": "年龄结构转换为三条生育率曲线"
+    },
+    {
+      "shot": 38,
+      "segment": 7,
+      "startFrame": 5865,
+      "endFrameExclusive": 6000,
+      "brief": "2024–2025年生育率回升",
+      "transition": "同一曲线继续向前延伸，真实表现回升",
+      "productionReview": "保留 2024 和 2025 回升，讨论多重相关条件。"
+    },
+    {
+      "shot": 39,
+      "segment": 7,
+      "startFrame": 6000,
+      "endFrameExclusive": 6138,
+      "brief": "2021、2026年人口减少地区",
+      "transition": "生育率曲线的节点逐渐返回地图中的行政区",
+      "productionReview": "2021 与 2026 用两次行政指定快照。新版告示 2026-61，2026-10-20 施行。"
+    },
+    {
+      "shot": 40,
+      "segment": 7,
+      "startFrame": 6138,
+      "endFrameExclusive": 6300,
+      "brief": "2052年地区老龄化预测",
+      "transition": "地图通过时间推进进入半透明未来状态",
+      "productionReview": "2052 年条件推计，2022 基期中位情景及假设注明。"
+    },
+    {
+      "shot": 41,
+      "segment": 8,
+      "startFrame": 6300,
+      "endFrameExclusive": 6456,
+      "brief": "世宗市建设及24.3万至39.2万的人口增长",
+      "transition": "从未来地图中的世宗位置进入真实城市",
+      "productionReview": "2012 设市与机构迁入。将两年登记人口和 2025 单年国内净迁移分开。"
+    },
+    {
+      "shot": 42,
+      "segment": 8,
+      "startFrame": 6456,
+      "endFrameExclusive": 6561,
+      "brief": "地区人口流入与青年迁移的区别",
+      "transition": "城市交通及人口数据自然展开"
+    },
+    {
+      "shot": 43,
+      "segment": 8,
+      "startFrame": 6561,
+      "endFrameExclusive": 6669,
+      "brief": "区域就业、住房、教育及交通的可能发展方向",
+      "transition": "城市之间逐渐形成相互连接的三维网络",
+      "productionReview": "说明建议提出者。现有交通、规划路线和推计分别标记。"
+    },
+    {
+      "shot": 44,
+      "segment": 8,
+      "startFrame": 6669,
+      "endFrameExclusive": 6750,
+      "brief": "回到开场城市的朱红光点，在画面提出最后问题",
+      "transition": "城市网络聚合成红色光点，再变回年轻人所在位置"
+    },
+    {
+      "shot": 45,
+      "segment": 8,
+      "startFrame": 6750,
+      "endFrameExclusive": 7200,
+      "brief": "制作模型、插件、Skills及工具署名",
+      "transition": "开头的红色光点重新排列形成动态署名画面",
+      "productionReview": "在 03:45–04:00 保留 15 秒动态署名。仅列实际使用的工具、素材及授权。"
+    }
+  ],
+  "audioPolicy": "禁止任何人声。韩英文字负责叙事，音乐与音效使用无人声素材。",
+  "pacingBySegment": [
+    {
+      "segment": 1,
+      "approach": "首帧提问，2 秒进入地图过渡，约 7 秒揭示 50.9%。把三地划分和人口比例叠在同一画面。历史两个实测点改成同一张图，并用全国地图上的连接轴承接公路。"
+    },
+    {
+      "segment": 2,
+      "approach": "接住首尔与釜山两个端点，从已建立的连接轴进入道路画面。让开通年份先出现，原始线路和地铁站名随后随运镜展开。五个新城保留同屏地图与时代信息。"
+    },
+    {
+      "segment": 3,
+      "approach": "先立起首尔市与首都圈两条明确标注的线，关键观测点随运动依次出现。过半事件只用一次揭示。切换登记人口时用明显的图例与口径卡，首尔和仁川、京畿的变化用同一尺度展开。"
+    },
+    {
+      "segment": 4,
+      "approach": "在同图上交替强调流入、流出与净值，镜头只停在反转和观测值上。对比 20 岁段与 30 岁段时由年龄卡引出，三地内部流用同一条路径语言回收。"
+    },
+    {
+      "segment": 5,
+      "approach": "工作、家庭、教育先作顺序图，接到 GRDP 的单年核心对照。产业和就业细节跟随建筑展开，至少保留单年数据、单位和来源的稳定读图时间。"
+    },
+    {
+      "segment": 6,
+      "approach": "保持少量可比较的指标。同一空间内从工作收入切入住房与通勤，2022 年样本和 2020 年抽样切换时停留口径卡，之后用同一动线进入教育支出。"
+    },
+    {
+      "segment": 7,
+      "approach": "提前进入釜山港或大田的具体场景，再用同一地图查看年龄与生育率。保留低点后的回升。法定指定、实际观测和中位推计依次用清晰视觉边界交代。"
+    },
+    {
+      "segment": 8,
+      "approach": "世宗实况和可选方向先后出现，空间线条聚成开场的朱红光点。结束提问可跨到片尾开始。03:45 起保留 15 秒动态署名。"
+    }
+  ],
+  "durationSeconds": 240,
+  "framesPerSegment": 900
+}

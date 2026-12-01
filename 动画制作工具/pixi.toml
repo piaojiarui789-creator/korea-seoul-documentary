@@ -1,0 +1,17 @@
+[workspace]
+name = "korea-animation-python"
+description = "数学动画、视频编码和数据处理环境"
+channels = ["conda-forge"]
+platforms = ["osx-arm64"]
+
+[dependencies]
+manim = "*"
+ffmpeg = "*"
+pandas = "*"
+geopandas = "*"
+librosa = ">=1.0.1,<2"
+opencv = ">=5.0.0,<6"
+
+[tasks]
+manim-version = "manim --version"
+ffmpeg-version = "ffmpeg -version"

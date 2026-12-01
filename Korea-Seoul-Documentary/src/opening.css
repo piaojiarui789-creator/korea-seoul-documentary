@@ -1,0 +1,118 @@
+.opening{
+  background:#0b1422;
+  color:#efe7d6;
+  font-family:Pretendard,sans-serif;
+  font-feature-settings:"tnum","ss01";
+  overflow:hidden;
+}
+.ocean{
+  background:
+    radial-gradient(ellipse at 68% 35%,#253a46 0%,#172934 37%,transparent 73%),
+    linear-gradient(132deg,#09111d,#0d1b2a 58%,#101c2a);
+}
+.relief-image{position:absolute;width:100%;height:100%;object-fit:cover;}
+.atlas-origin{
+  position:absolute;width:16px;height:16px;border-radius:50%;background:#df725e;
+  box-shadow:0 0 0 7px #d75a4938,0 0 25px 5px #d75a49b0;
+  transform:translate(-50%,-50%);
+}
+.map-camera{position:absolute;inset:0;overflow:hidden;}
+.map-plane{position:absolute;}
+.atlas-grid,.boundaries,.coast-depth,.population-canvas,.relief,.atlas-labels{position:absolute;inset:0;}
+.atlas-grid path{stroke:#adc0b72a;stroke-width:1;stroke-dasharray:3 6;fill:none;}
+.atlas-grid text{font:16px Inter,sans-serif;fill:#bac4b4a1;}
+.atlas-labels{pointer-events:none;}
+.place{position:absolute;}
+.place-point,.seoul-point{
+  position:absolute;width:6px;height:6px;background:#efe7d6;border-radius:100%;transform:translate(-50%,-50%);
+  box-shadow:0 0 0 2px #101d2b;
+}
+.seoul-point{background:#f49882;width:10px;height:10px;}
+.place-name{position:absolute;white-space:nowrap;font-size:22px;font-weight:630;text-shadow:0 1px 4px #0b1422,0 0 4px #0b1422,0 0 9px #0b1422;}
+.sea{position:absolute;left:798px;top:542px;letter-spacing:.26em;font:600 23px NotoSerifKR;color:#afbbb7b0;}
+.map-note,.historic-boundary-note{
+  position:absolute;top:868px;left:880px;font-size:18px;font-weight:560;color:#c2ccc6;
+}
+.map-note{left:108px;top:723px;line-height:1.58;}
+.map-note span{display:block;color:#9caeac;}
+.historic-boundary-note{color:#cfbd9e;left:108px;top:728px;}
+.historic-boundary-note span{margin:0 8px;}
+.opening-title,.metric,.history-metric{position:absolute;left:104px;top:167px;max-width:780px;}
+.opening-title{top:194px;}
+.overline{display:flex;gap:18px;align-items:center;font-size:25px;font-weight:580;letter-spacing:.10em;color:#dfad84;}
+.overline::before{content:"";display:inline-block;width:38px;height:2px;background:#d75a49;}
+.opening-title h1{font-family:NotoSerifKR,serif;font-size:82px;font-weight:720;line-height:1.28;letter-spacing:-.06em;margin:23px 0 0;}
+.census-tag{position:absolute;left:107px;top:118px;font-size:24px;font-weight:570;letter-spacing:.035em;color:#c5cecb;display:flex;gap:16px;align-items:center;}
+.census-tag span{width:29px;height:2px;background:#d75a49;}
+.metric{top:285px;}
+.metric-total{top:329px;left:108px;}
+.description{font-size:37px;font-weight:600;letter-spacing:-.045em;color:#e6e5d9;}
+.big{font-family:Inter,Pretendard,sans-serif;font-weight:620;line-height:1;letter-spacing:-.085em;white-space:nowrap;}
+.capital-number{font-size:212px;color:#ef8470;margin-top:14px;}
+.big span{font:590 86px Pretendard,sans-serif;letter-spacing:-.07em;margin-left:14px;}
+.total-number{font-size:120px;margin-top:20px;}
+.total-number span{font-size:46px;letter-spacing:-.04em;}
+.metric-detail{position:absolute;top:311px;left:5px;white-space:nowrap;color:#cbd3ca;font-size:31px;font-weight:520;letter-spacing:-.025em;}
+.metric-detail b{font-weight:480;color:#d58d7b;margin:0 5px;}
+.metric-detail strong{color:#f2b09e;}
+.source{position:absolute;left:109px;top:818px;display:grid;gap:7px;color:#a9b8b6;font-size:20px;letter-spacing:.015em;}
+.comparison{position:absolute;left:931px;top:333px;width:844px;}
+.compare-labels{display:flex;justify-content:space-between;padding-right:20px;font-size:25px;color:#c8d2cb;}
+.compare-labels span{display:flex;gap:10px;align-items:center;}
+.compare-labels strong{color:#efe7d6;font-weight:620;}
+.compare-labels i{width:9px;height:9px;}
+.compare-pop-note{margin-top:170px;color:#8fa5a8;font-size:19px;}
+.land-line{margin-top:63px;color:#e3e1d5;font-size:26px;font-weight:590;}
+.land-track{height:28px;background:#45647770;margin:16px 0 13px;border-radius:2px;overflow:hidden;}
+.land-track span{background:#d75a49;height:100%;display:block;}
+.land-scale{display:flex;justify-content:space-between;color:#9bb3b6;font:550 21px Inter,Pretendard,sans-serif;}
+.land-scale span:first-child{color:#f2947d;}
+.history-metric{top:240px;}
+.history-metric .big{font-size:171px;margin:25px 0 28px;color:#e0b77d;}
+.history-metric .big span{font-size:62px;}
+.history-metric .description strong{color:#e9bc84;margin-left:12px;}
+.historic-source{font-size:20px;color:#cbb491;margin-top:36px;}
+.subtitle-vignette{position:absolute;inset:820px 0 0;background:linear-gradient(transparent,#080e1880 38%,#080e18ed);}
+.caption{position:absolute;left:145px;right:145px;bottom:60px;text-align:center;text-shadow:0 2px 9px #000,0 2px 2px #000;}
+.caption-ko{font-size:40px;font-weight:660;line-height:1.22;letter-spacing:-.026em;color:#fff2e2;}
+.caption-en{font-family:Inter,sans-serif;font-size:26px;font-weight:510;color:#d9e0df;line-height:1.45;}
+
+.city-opening,.city-canvas{position:absolute;inset:0;width:100%;height:100%;}
+.city-note{
+  position:absolute;top:70px;right:104px;color:#d6ddce;
+  font-size:22px;letter-spacing:.035em;text-shadow:0 2px 8px #09101c;
+}
+.city-anchor{z-index:1;}
+
+.connection-axis{position:absolute;inset:0;pointer-events:none;}
+.historical-comparison,.road-intro{position:absolute;left:104px;width:736px;}
+.historical-comparison{top:154px;}
+.historical-comparison h2,.road-intro h2{letter-spacing:-.045em;margin:24px 0 0;font-weight:660;}
+.historical-comparison h2{font-size:51px;}
+.historical-axis{
+  display:flex;justify-content:space-between;
+  margin:34px 103px 8px 124px;
+  font:500 18px Inter,sans-serif;color:#a9b7bd;
+}
+.historical-row{
+  display:grid;grid-template-columns:107px 1fr 86px;gap:17px;align-items:center;
+  height:53px;font-size:27px;font-weight:560;
+}
+.historical-row > span{white-space:nowrap;}
+.historical-row strong{font:640 28px Inter,sans-serif;text-align:right;color:#f3d2a1;}
+.historical-track{
+  height:22px;border-radius:1px;
+  background:repeating-linear-gradient(to right,#34474e 0,#34474e calc(33.333% - 1px),#aab7a967 calc(33.333% - 1px),#aab7a967 33.333%);
+}
+.historical-track i{height:100%;display:block;background:#bda87f;}
+.historical-track .historical-next{background:#e98b71;}
+.historical-change{font-size:27px;color:#c1cbd0;margin:20px 0 0;}
+.historical-change strong{font-family:Inter,Pretendard,sans-serif;color:#f0a389;padding-left:12px;}
+.historical-seoul{display:grid;gap:7px;margin:32px 0 0;font-size:24px;color:#ced8d9;}
+.historical-seoul b{display:inline;}
+.historical-seoul strong{font:570 43px Inter,sans-serif;letter-spacing:-0.035em;color:#d9e6e8;}
+.historical-comparison .historic-source{margin-top:39px;}
+.road-intro{top:260px;}
+.road-intro h2{font-family:NotoSerifKR,serif;font-size:81px;color:#f5e3c3;}
+.road-intro p{font-size:35px;color:#dfe7d9;margin:31px 0 0;}
+.road-intro p strong{font-size:30px;color:#f1c58c;margin-left:11px;}
